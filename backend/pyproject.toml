@@ -1,0 +1,25 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.121.1",
+    "numpy>=2.2.6",
+    "opencv-python>=4.11.0.86",
+    "pydantic>=2.12.4",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.2.1",
+    "sqlalchemy>=2.0.44",
+    "uvicorn>=0.38.0",
+    "yt-dlp>=2025.10.22",
+]
+[dependency-groups]
+dev = [
+    "pyproject-runner>=0.3.0",
+]
+[tool.pyproject-runner.tasks]
+api = "uvicorn app:app --app-dir src --reload --port 9090"
+
+
